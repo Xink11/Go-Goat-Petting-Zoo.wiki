@@ -1,0 +1,1 @@
+![hOi get ur compuper to wark pls](https://lh5.googleusercontent.com/exby52hYSNJMxKyIzzIqNxdiEYArgoTqKLRpwtbgpWRFE6B01XFggtSraqzoiV5V36DTPgihRT4edadSZ0N6bGPuAgbjrVbCYdcNyRs_F8XL1u1dGTCe8ObA_CTiKWqTPPXHW7cp)Welcome to the Go-Goat-Petting-Zoo wiki!
